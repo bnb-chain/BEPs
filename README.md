@@ -114,6 +114,7 @@ Here is the list of subjects of BEPs:
 | [BEP-714](./BEPs/BEP-714.md) | Reduce Initial Backoff Time to 1 Second | Standards | Draft |
 | [BEP-718](./BEPs/BEP-718.md) | Hardfork Meta-Jenner | Information | Draft |
 | [BEP-736](./BEPs/BEP-736.md) | Post-Quantum Signature Verification Precompiles | Standards | Draft |
+| [BEP-741](./BEPs/BEP-741.md) | Per-Account Protection Against EIP-7702 Delegation | Standards | Draft |
 
 # BAPs
 BAP (BNB Application Proposal) defines standards for application layer interactions on BNB Chain. Unlike BEPs which govern core protocol changes, BAPs focus on establishing conventions and interfaces for how applications communicate and interact with each other within the BNB Chain ecosystem.
