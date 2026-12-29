@@ -103,16 +103,16 @@ Here is the list of subjects of BEPs:
 | [BEP-657](./BEPs/BEP-657.md) | Limit Blob Transaction Inclusion by Block Number | Standards | Enabled |
 | [BEP-658](./BEPs/BEP-658.md) | Hardfork Meta-Osaka/Mendel | Information | Enabled |
 | [BEP-659](./BEPs/BEP-659.md) | Implement EIP-7951 Precompile for secp256r1 Curve Support | Standards | Enabled |
-| [BEP-673](./BEPs/BEP-673.md) | Hardfork Meta-Pasteur | Information | Draft |
-| [BEP-675](./BEPs/BEP-675.md) | Builder-Proposed Block with Validator Blind Signing | Standards | Draft |
+| [BEP-673](./BEPs/BEP-673.md) | Hardfork Meta-Pasteur | Information | Enabled |
+| [BEP-675](./BEPs/BEP-675.md) | Builder-Proposed Block with Validator Blind Signing | Standards | Enabled |
 | [BEP-677](./BEPs/BEP-677.md) | Implement EIP-8056 Scaled UI Amount | Standards | Draft |
-| [BEP-682](./BEPs/BEP-682.md) | Reject Duplicate Validators in CometBFT Light Block Validation | Standards | Draft |
-| [BEP-695](./BEPs/BEP-695.md) | Staking and Governance Security Hardening | Standards | Draft |
-| [BEP-702](./BEPs/BEP-702.md) | Compliant Asset Standard on BNB Smart Chain | Standards | Draft |
-| [BEP-703](./BEPs/BEP-703.md) | Payment Lane on BNB Smart Chain | Standards | Draft |
-| [BEP-706](./BEPs/BEP-706.md) | Millisecond-Precision Block Timestamp Precompile | Standards | Draft |
-| [BEP-714](./BEPs/BEP-714.md) | Reduce Initial Backoff Time to 1 Second | Standards | Draft |
-| [BEP-718](./BEPs/BEP-718.md) | Hardfork Meta-Jenner | Information | Draft |
+| [BEP-682](./BEPs/BEP-682.md) | Reject Duplicate Validators in CometBFT Light Block Validation | Standards | Enabled |
+| [BEP-695](./BEPs/BEP-695.md) | Staking and Governance Security Hardening | Standards | Enabled |
+| [BEP-702](./BEPs/BEP-702.md) | Compliant Asset Standard on BNB Smart Chain | Standards | Enabled |
+| [BEP-703](./BEPs/BEP-703.md) | Payment Lane on BNB Smart Chain | Standards | Enabled |
+| [BEP-706](./BEPs/BEP-706.md) | Millisecond-Precision Block Timestamp Precompile | Standards | Enabled |
+| [BEP-714](./BEPs/BEP-714.md) | Reduce Initial Backoff Time to 1 Second | Standards | Candidate |
+| [BEP-718](./BEPs/BEP-718.md) | Hardfork Meta-Jenner | Information | Enabled |
 | [BEP-736](./BEPs/BEP-736.md) | Post-Quantum Signature Verification Precompiles | Standards | Draft |
 
 # BAPs
